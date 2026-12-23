@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you cite this paper, please use the metadata below."
+title: "The Cost of Post-Quantum Bitcoin"
+type: report
+authors:
+  - family-names: Dua
+    given-names: Aditya
+url: "https://github.com/DuaAditya/post-quantum-bitcoin-cost"
